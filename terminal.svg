@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 380" width="860" role="img" aria-label="Terminal: whoami forsensics-collab. Focus: digital forensics, OSINT, web crawling, Python. Status: online.">
+  <style>
+    text { font-family: "Cascadia Code", "Fira Code", Consolas, "Courier New", monospace; font-size: 16px; fill: #39ff14; }
+    .dim { fill: #1f9d0f; }
+    .out { fill: #b6ffa8; }
+    .cmd { clip-path: inset(0 100% 0 0); animation: type .9s steps(22) forwards; }
+    .res { opacity: 0; animation: show .01s linear forwards; }
+    .c1 { animation-delay: .4s }  .r1 { animation-delay: 1.5s }
+    .c2 { animation-delay: 2.2s } .r2 { animation-delay: 3.3s }
+    .c3 { animation-delay: 4.0s } .r3 { animation-delay: 5.1s }
+    .c4 { animation-delay: 5.8s } .r4 { animation-delay: 6.9s }
+    .cur { opacity: 0; animation: show .01s linear 7.4s forwards, blink 1s steps(1) 7.4s infinite; }
+    @keyframes type { to { clip-path: inset(0 0 0 0); } }
+    @keyframes show { to { opacity: 1; } }
+    @keyframes blink { 50% { fill-opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .cmd, .res, .cur { animation: none; clip-path: none; opacity: 1; }
+    }
+  </style>
+  <rect width="860" height="380" rx="10" fill="#020a02" stroke="#1f9d0f" stroke-width="1.5"/>
+  <rect width="860" height="34" rx="10" fill="#06200a"/>
+  <rect y="24" width="860" height="10" fill="#06200a"/>
+  <line x1="0" y1="34" x2="860" y2="34" stroke="#1f9d0f"/>
+  <circle cx="22" cy="17" r="5.5" fill="#1f9d0f"/><circle cx="42" cy="17" r="5.5" fill="#1f9d0f" fill-opacity=".6"/><circle cx="62" cy="17" r="5.5" fill="#1f9d0f" fill-opacity=".3"/>
+  <text x="430" y="22" text-anchor="middle" class="dim" style="font-size:13px">forsensics-collab@github: ~</text>
+
+  <text x="28" y="76"><tspan class="dim">root@forsensics:~# </tspan></text>
+  <text x="218" y="76" class="cmd c1">whoami</text>
+  <text x="28" y="104" class="out res r1">forsensics-collab</text>
+
+  <text x="28" y="146"><tspan class="dim">root@forsensics:~# </tspan></text>
+  <text x="218" y="146" class="cmd c2">cat focus.txt</text>
+  <text x="28" y="174" class="out res r2">digital forensics | osint | web crawling | python</text>
+
+  <text x="28" y="216"><tspan class="dim">root@forsensics:~# </tspan></text>
+  <text x="218" y="216" class="cmd c3">ls -la ~/projects</text>
+  <text x="28" y="244" class="out res r3">drwx------  [classified]   access: restricted</text>
+
+  <text x="28" y="286"><tspan class="dim">root@forsensics:~# </tspan></text>
+  <text x="218" y="286" class="cmd c4">./status --now</text>
+  <text x="28" y="314" class="out res r4">[+] online. following the trail.</text>
+
+  <text x="28" y="350"><tspan class="dim">root@forsensics:~# </tspan></text>
+  <rect class="cur" x="218" y="336" width="10" height="18" fill="#39ff14"/>
+</svg>
