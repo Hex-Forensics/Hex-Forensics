@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg" width="860" alt="FORSENSICS-COLLAB: digital forensics, OSINT, crawl engineering">
+  <img src="banner.svg" width="860" alt="HEXFORENSICS: digital forensics, OSINT, crawl engineering">
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <img src="terminal.svg" width="860" alt="Terminal session: whoami returns forsensics-collab; focus is digital forensics, OSINT, web crawling and data pipelines; projects are restricted; status online.">
+  <img src="terminal.svg" width="860" alt="Terminal session: whoami returns HexForensics; focus is digital forensics, OSINT, web crawling and data pipelines; projects are restricted; status online.">
 </p>
 
 <p align="center">
