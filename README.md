@@ -28,17 +28,9 @@ record that can be checked afterwards.
   <img src="stats.svg" width="860" alt="155K+ URLs processed, 78K+ pages analysed, 256 parallel workers, 84K domains triaged in one sweep">
 </p>
 
-## `> ./capabilities --list`
-
-| Module | What it does | How |
-| :-- | :-- | :-- |
-| `recon.crawler` | Fetches and reads public pages at scale | Multi-threaded frontier, URL identity keys, per-domain caps, robots-aware fetching |
-| `osint.discovery` | Finds targets nobody handed over | Search-driven discovery, outbound-link ranking, lookalike and clone-domain sweeps over DNS |
-| `forensics.trace` | Turns pages into evidence | Indicator extraction, site-type classification, audience detection, stored page records |
-| `chain.trace` | Follows funds across wallets | Multi-hop flow tracing, contract checks, exchange and bridge attribution |
-| `ai.review` | Triage that a person would take weeks to do | Batched LLM classification, self-learning search queries, hard spending caps |
-| `data.pipeline` | Keeps the dataset clean | Deduplication, resumable runs, retry passes, CSV and Markdown export |
-| `viz.console` | Shows the operation live | Streaming dashboard, activity console, radar and pipeline views |
+<p align="center">
+  <img src="capabilities.svg" width="860" alt="Capabilities: crawler, discovery, forensics, chain tracing, AI review, data pipeline, console">
+</p>
 
 <p align="center">
   <img src="panels.svg" width="860" alt="Loaded modules: recon.crawler, osint.discovery, forensics.trace, ai.review, data.pipeline, viz.console. Radar scope scanning.">
@@ -73,14 +65,9 @@ REPORTING    PDF specifications with diagrams · live dashboards
 QUALITY      pytest suites · type-checked builds
 ```
 
-## `> ls -la ~/projects`
-
-| Project | Type | Status |
-| :-- | :-- | :-- |
-| Web intelligence crawler | Discovery, crawl and classification engine with a live console | `private` · active |
-| Wallet intelligence dashboard | Analyst dashboard for wallet and flow investigation | `private` · active |
-
-Source is private by default. Access is granted per engagement.
+<p align="center">
+  <img src="projects.svg" width="860" alt="Projects: web intelligence crawler and wallet intelligence dashboard, both private and active">
+</p>
 
 ## `> ./contact --open`
 
