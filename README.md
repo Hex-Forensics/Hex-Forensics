@@ -44,6 +44,14 @@
 </p>
 
 <p align="center">
+  <img src="contrib.svg" width="860" alt="Contribution heatmap for the last year, drawn as a terminal window">
+</p>
+
+<p align="center">
+  <img src="activity.svg" width="860" alt="Activity log: commits by repository and repositories created; private repositories are not named">
+</p>
+
+<p align="center">
   <img src="contact.svg" width="860" alt="Contact: open an issue on this repository">
 </p>
 
