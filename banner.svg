@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 250" width="860" role="img" aria-label="HEXFORENSICS: digital forensics, OSINT, crawl engineering">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 250" width="860" role="img" aria-label="HEXFORENSICS: crypto forensics, OSINT, coder">
 <style>
 text{font-family:"Cascadia Code","Fira Code",Consolas,"Courier New",monospace}
 .rain{animation:fall linear infinite}@keyframes fall{from{transform:translateY(-272px)}to{transform:translateY(260px)}}
@@ -9,7 +9,7 @@ text{font-family:"Cascadia Code","Fira Code",Consolas,"Courier New",monospace}
 @keyframes g1{0%,100%{transform:translate(0,0)}8%{transform:translate(-4px,1px)}10%{transform:translate(3px,-1px)}12%{transform:translate(0,0)}55%{transform:translate(-2px,0)}57%{transform:translate(0,0)}}
 @keyframes g2{0%,100%{transform:translate(0,0)}9%{transform:translate(4px,-1px)}11%{transform:translate(-3px,1px)}13%{transform:translate(0,0)}71%{transform:translate(3px,0)}73%{transform:translate(0,0)}}
 @keyframes flick{0%,100%{opacity:1}47%{opacity:1}48%{opacity:.55}49%{opacity:1}}
-.sub{font-size:15px;fill:#b6ffa8;text-anchor:middle;clip-path:inset(0 100% 0 0);animation:type 2.2s steps(52) .6s forwards}
+.sub{font-size:15px;fill:#b6ffa8;text-anchor:middle;clip-path:inset(0 100% 0 0);animation:type 2.2s steps(40) .6s forwards}
 @keyframes type{to{clip-path:inset(0 0 0 0)}}
 .bar{animation:sweep 5s linear infinite}
 @keyframes sweep{from{transform:translateY(-40px)}to{transform:translateY(250px)}}
@@ -30,7 +30,7 @@ text{font-family:"Cascadia Code","Fira Code",Consolas,"Courier New",monospace}
 <text class="t g1" x="430.0" y="128">HEXFORENSICS</text>
 <text class="t g2" x="430.0" y="128">HEXFORENSICS</text>
 <text class="t main" x="430.0" y="128">HEXFORENSICS</text>
-<text class="sub" x="430.0" y="162">// digital forensics  ::  osint  ::  crawl engineering</text>
+<text class="sub" x="430.0" y="162">// crypto forensics  ::  osint  ::  coder</text>
 <rect class="bar" width="860" height="40" fill="url(#beam)"/>
 <rect width="860" height="250" fill="url(#scan)" opacity=".28"/>
 <text class="tag" x="16" y="22">SYS://PROFILE <tspan class="blink" fill="#39ff14">● LIVE</tspan></text>
