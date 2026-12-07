@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 54" width="860" role="img" aria-label="End of transmission">
+<style>text{font-family:"Cascadia Code","Fira Code",Consolas,"Courier New",monospace;font-size:13px;fill:#1f9d0f}.tick{animation:slide 40s linear infinite}@keyframes slide{to{transform:translateX(-1560px)}}@media (prefers-reduced-motion: reduce){*{animation:none!important;opacity:1!important;clip-path:none!important;transform:none!important}}</style>
+<defs><clipPath id="f"><rect width="860" height="54" rx="10"/></clipPath>
+<linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#020a02"/><stop offset=".12" stop-color="#020a02" stop-opacity="0"/><stop offset=".88" stop-color="#020a02" stop-opacity="0"/><stop offset="1" stop-color="#020a02"/></linearGradient></defs>
+<g clip-path="url(#f)"><rect width="860" height="54" fill="#020a02"/>
+<text class="tick" x="0" y="22">1C 0B 63 FF D7 29 83 74 D9 BD 74 FC 11 AD D7 B9 CA 65 03 95 22 69 FD 66 9F 63 76 EE 71 87 97 37 FD 5F 72 F8 D5 1C 4A C9 1B 6D 0C 48 D4 1A 1E 5E C9 E6 A0 39 28 54 A8 61 5E EF 10 9F C1 BF A9 E2 56 37 01 28 8F 29 B3 D7 3F 6A C2 B6 9E DD 2C 19 F2 64 BE E4 62 A5 BA F2 0F D2 7E CF 14 C0 11 ED 20 1F 83 63 20 AD B9 8B AB 16 86 A2 8D 98 01 21 0C 77 36 F3 EE C5 80 DC 1C 0B 63 FF D7 29 83 74 D9 BD 74 FC 11 AD D7 B9 CA 65 03 95 22 69 FD 66 9F 63 76 EE 71 87 97 37 FD 5F 72 F8 D5 1C 4A C9 1B 6D 0C 48 D4 1A 1E 5E C9 E6 A0 39 28 54 A8 61 5E EF 10 9F C1 BF A9 E2 56 37 01 28 8F 29 B3 D7 3F 6A C2 B6 9E DD 2C 19 F2 64 BE E4 62 A5 BA F2 0F D2 7E CF 14 C0 11 ED 20 1F 83 63 20 AD B9 8B AB 16 86 A2 8D 98 01 21 0C 77 36 F3 EE C5 80 DC</text>
+<rect width="860" height="54" fill="url(#fade)"/>
+<text x="430.0" y="43" text-anchor="middle" style="fill:#39ff14">[ EOF ] connection closed by remote host</text></g>
+<rect x=".75" y=".75" width="858.5" height="52.5" rx="10" fill="none" stroke="#1f9d0f" stroke-width="1.5"/>
+</svg>
