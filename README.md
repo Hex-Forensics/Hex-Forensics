@@ -15,14 +15,9 @@
   <img src="terminal.svg" width="860" alt="Terminal session: whoami returns forsensics-collab; focus is digital forensics, OSINT, web crawling and data pipelines; projects are restricted; status online.">
 </p>
 
-## `> cat about.txt`
-
-Investigation tooling for the open web. The work here turns very large, messy sets of
-domains and pages into evidence an analyst can act on: what a site is, who it targets,
-which indicators it exposes, and where the trail leads next.
-
-Everything is built to run unattended at scale, stay inside a fixed budget, and leave a
-record that can be checked afterwards.
+<p align="center">
+  <img src="about.svg" width="860" alt="About: investigation tooling for the open web; digital forensics, OSINT, large-scale web crawling">
+</p>
 
 <p align="center">
   <img src="stats.svg" width="860" alt="155K+ URLs processed, 78K+ pages analysed, 256 parallel workers, 84K domains triaged in one sweep">
@@ -36,45 +31,21 @@ record that can be checked afterwards.
   <img src="panels.svg" width="860" alt="Loaded modules: recon.crawler, osint.discovery, forensics.trace, ai.review, data.pipeline, viz.console. Radar scope scanning.">
 </p>
 
-## `> ./pipeline --explain`
+<p align="center">
+  <img src="pipeline.svg" width="860" alt="Pipeline: seeds and queries, then discover, fetch, extract, classify, report; new queries learned from results feed back into discovery">
+</p>
 
-```text
- SEEDS / QUERIES
-       │
-       ▼
- ┌───────────┐   ┌───────────┐   ┌───────────┐   ┌───────────┐   ┌───────────┐
- │ DISCOVER  │──▶│   FETCH   │──▶│  EXTRACT  │──▶│ CLASSIFY  │──▶│  REPORT   │
- │ search,   │   │ 256 thr., │   │ text,     │   │ rules +   │   │ dashboard,│
- │ links,    │   │ dedupe,   │   │ links,    │   │ LLM batch │   │ exports,  │
- │ clones    │   │ robots    │   │ indicators│   │ review    │   │ documents │
- └───────────┘   └───────────┘   └───────────┘   └───────────┘   └───────────┘
-       ▲                                               │
-       └────────── new queries learned from results ◀──┘
-```
-
-## `> cat arsenal.txt`
-
-```text
-LANGUAGES    Python · TypeScript · SQL
-BACKEND      Django · Django REST Framework · threaded crawl engine
-FRONTEND     React · Vite · canvas and SVG visualisation
-STORAGE      SQLite (WAL) · JSON run archives · Markdown and CSV exports
-AI           LLM classification · web-search discovery · cost accounting
-NETWORK      DNS resolution pools · HTTP clients · robots.txt handling
-REPORTING    PDF specifications with diagrams · live dashboards
-QUALITY      pytest suites · type-checked builds
-```
+<p align="center">
+  <img src="arsenal.svg" width="860" alt="Stack: Python, TypeScript, SQL, Django, React, SQLite, LLM classification, DNS and HTTP tooling, PDF reporting, pytest">
+</p>
 
 <p align="center">
   <img src="projects.svg" width="860" alt="Projects: web intelligence crawler and wallet intelligence dashboard, both private and active">
 </p>
 
-## `> ./contact --open`
-
-```text
-CHANNEL   open an issue on this repository
-REPLY     through GitHub
-```
+<p align="center">
+  <img src="contact.svg" width="860" alt="Contact: open an issue on this repository">
+</p>
 
 <p align="center">
   <img src="footer.svg" width="860" alt="End of transmission">
