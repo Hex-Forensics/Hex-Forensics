@@ -40,7 +40,7 @@
 </p>
 
 <p align="center">
-  <img src="projects.svg" width="860" alt="Projects: web intelligence crawler and wallet intelligence dashboard, both private and active">
+  <img src="projects.svg" width="860" alt="Projects, all private and active: web intelligence crawler, multi-chain explorer, P2P market monitor, wallet intelligence dashboard">
 </p>
 
 <p align="center">
